@@ -2,12 +2,14 @@
 
 **Endeavor: Retro-BASIC**  
 **Repository: \<[http://source.retro-basic.net/ecma55.demo](http://source.retro-basic.net/ecma55.demo)\>**  
-**Version: 1.0.0**  
+**Version: 1.1.0**  
 **Environments: ECMA55 (Minimal BASIC)**  
-**Compliance: Retro-Frame 1.0**  
+**Compliance: Retro-Frame 1.1**  
 **License: MIT (see `LICENSE`)**  
 
 Copyright (c) 2026 Ingo Boehmer \<ingo@retro-leisure.net\>
+
+with exception of parts from external sources (see chapter 2).
 
 All product names, logos, and brands are property of their respective owners.
 
@@ -16,13 +18,15 @@ All product names, logos, and brands are property of their respective owners.
 
 1. Overview
 
-2. How to run the programs
+2. Parts from external sources
 
-3. Usage
+3. How to run the programs
 
-4. Security level
+4. Usage
 
-5. References
+5. Security level
+
+6. References
 
 
 ## 1. Overview
@@ -35,7 +39,18 @@ Development of this software is subject to Retro-BASIC and complies to the
 **Retro-Frame Common Documentation**.
 
 
-## 2. How to run the programs
+## 2. Parts from external sources
+
+Chapter 5 of `doc/demo-doc.txt` and `src/LUNAR.BAS` are taken from **BASIC
+Computer Games** and slightly modified to comply with ECMA-55 (in particular,
+multiple statements in one line separated by colons were split into seperate
+lines and the LET keyword was prepended to each assignment).
+
+The copyright was on David Ahl, respective Creative Computing, who generously
+released his work to the public domain in 2022.
+
+
+## 3. How to run the programs
 
 The Minimal BASIC demo programs are located in the `src/` directory.
 
@@ -44,12 +59,12 @@ interpreter or compiler (Retro-C, for example, provides the simple interpreter
 **RECMA55**).
 
 
-## 3. Usage
+## 4. Usage
 
 See `doc/demo-doc.txt` for a description of each demo program.
 
 
-## 4. Security level
+## 5. Security level
 
 All ECMA-55 Minimal BASIC demo programs have security level *medium*. They
 should not do any harm on your computer but do not assume that pseudo-random
@@ -60,7 +75,12 @@ necessary to run the ECMA-55 Minimal BASIC demo programs in security level
 *low*.
 
 
-## 5. References
+## 6. References
+
+### BASIC Computer Games
+
+BASIC Computer Games (Microcomputer Edition), David H. Ahl (ed.), Creative
+Computing, 1978.
 
 ### ECMA-55 Minimal BASIC
 

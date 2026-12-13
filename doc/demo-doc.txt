@@ -13,8 +13,8 @@ Demo Program Description
 
 Repository:  <http://source.retro-basic.net/ecma55.demo>
 File:        /doc/demo-doc.txt//
-Version:     01.00.00
-Compliance:  Retro-Frame 1.0
+Version:     01.01.00
+Compliance:  Retro-Frame 1.1
 License:     MIT
 
 Copyright (c) 2026 Ingo Boehmer <ingo@retro-leisure.net>
@@ -47,6 +47,11 @@ Change history
 
   Initial version.
 
+2026-12-13 : 01.01.00 : Ingo
+
+  Compliance switched to Retro-Frame 1.1; chapter 5 added for the LUNAR
+  program.
+
 
 Contents
 -------------------------------------------------------------------------------
@@ -61,6 +66,8 @@ Contents
 3. CALC.BAS
 
 4. HANGMAN.BAS
+
+5. LUNAR.BAS
 
 
 
@@ -155,3 +162,25 @@ letter, the hangman is complete and you loose:
 
 However, if all letters of a word are guessed before, you win. In either case,
 the program starts over.
+
+
+
+5. LUNAR.BAS
+===============================================================================
+
+This program and the text staring at the next paragraph are taken, with slight
+modifications, from the book BASIC Computer Games (Microcomputer Edition),
+chapter Lunar LEM Rocket, by David H. Ahl, who generously released his work to
+the public domain in 2022.
+
+LUNAR was originally in FOCAL by Jim Storer while a student at Lexington High
+School and subsequently converted to BASIC by David Ahl.
+
+In this program, you set the burn rate of the retro rockets (pounds of fuel per
+second) every 10 seconds and attempt to achieve a soft landing on the moon. 200
+lbs/sec really puts the brakes on, and 0 lbs/sec is a free fall. Ignition
+occurs at 8 lbs/sec, so do not use burn rates between 1 and 7 lbs/sec. To make
+the landing more of a challenge, but more closely approximate the real Apollo
+LEM capsule, you might edit the program by making the available fuel at the
+start (N) equal to 16000 lbs (line 143), and the weigth of the capsule (M)
+equal to 32500 lbs (line 142).
